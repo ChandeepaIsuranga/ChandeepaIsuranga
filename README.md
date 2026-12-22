@@ -7,7 +7,10 @@
 
 <br /><br />
 
-
+<!-- Dynamic Typing Subtitle -->
+<a href="https://github.com/ChandeepaIsuranga">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Full+Stack+Software+Developer+%F0%9F%9A%80;SLIIT+Undergraduate+%E2%80%A2+Software+Engineering+%F0%9F%8E%93;Java+%E2%80%A2+MERN+Stack+%E2%80%A2+Android+Development+%F0%9F%92%BB;Always+Learning+%26+Building+Clean+Solutions+%E2%9C%A8" alt="Typing SVG" />
+</a>
 
 <br />
 
