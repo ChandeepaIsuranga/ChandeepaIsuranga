@@ -63,7 +63,7 @@
 
 <div align="center">
   <a href="mailto:chandeepaisuranga99@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-chandeepaisuranga0114%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-chandeepaisuranga99%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   &nbsp;
   <a href="https://github.com/ChandeepaIsuranga">
