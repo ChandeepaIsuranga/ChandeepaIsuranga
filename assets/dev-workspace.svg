@@ -88,17 +88,23 @@
   <text x="158" y="179.5" fill="#34D399" font-family="'Fira Code', monospace" font-size="10">BUILD SUCCESSFUL • 0 errors</text>
 
   <!-- Floating Tech Pills -->
-  <g class="ws-float1" transform="translate(22, 72)">
-    <rect width="68" height="28" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.6"/>
-    <text x="34" y="18" text-anchor="middle" fill="#38BDF8" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">JAVA</text>
+  <g transform="translate(22, 72)">
+    <g class="ws-float1">
+      <rect width="68" height="28" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.6"/>
+      <text x="34" y="18" text-anchor="middle" fill="#38BDF8" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">JAVA</text>
+    </g>
   </g>
-  <g class="ws-float2" transform="translate(328, 66)">
-    <rect width="74" height="28" rx="8" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.6"/>
-    <text x="37" y="18" text-anchor="middle" fill="#A5B4FC" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">MERN</text>
+  <g transform="translate(328, 66)">
+    <g class="ws-float2">
+      <rect width="74" height="28" rx="8" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.6"/>
+      <text x="37" y="18" text-anchor="middle" fill="#A5B4FC" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">MERN</text>
+    </g>
   </g>
-  <g class="ws-float3" transform="translate(318, 178)">
-    <rect width="84" height="28" rx="8" fill="#1E293B" stroke="#34D399" stroke-opacity="0.6"/>
-    <text x="42" y="18" text-anchor="middle" fill="#6EE7B7" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">ANDROID</text>
+  <g transform="translate(318, 178)">
+    <g class="ws-float3">
+      <rect width="84" height="28" rx="8" fill="#1E293B" stroke="#34D399" stroke-opacity="0.6"/>
+      <text x="42" y="18" text-anchor="middle" fill="#6EE7B7" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">ANDROID</text>
+    </g>
   </g>
 
   <!-- Bottom Caption -->
