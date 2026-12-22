@@ -46,7 +46,7 @@
         <li>📱 Exploring mobile app development with <strong>Android (Java &amp; Gradle)</strong></li>
         <li>🎓 Pursuing a <strong>BSc (Hons) in Information Technology</strong> at <strong>SLIIT</strong></li>
         <li>🎬 Also enjoy crafting product promos &amp; UI visuals with <strong>Premiere Pro</strong>, <strong>After Effects</strong> &amp; <strong>Figma</strong></li>
-        <li>✉️ Reach me at <a href="mailto:chandeepaisuranga0114@gmail.com"><strong>chandeepaisuranga0114@gmail.com</strong></a></li>
+        <li>✉️ Reach me at <a href="mailto:chandeepaisuranga99@gmail.com"><strong>chandeepaisuranga99@gmail.com</strong></a></li>
       </ul>
     </td>
     <td width="42%" align="center" valign="middle">
@@ -62,7 +62,7 @@
 ## 🌐 Connect With Me
 
 <div align="center">
-  <a href="mailto:chandeepaisuranga0114@gmail.com">
+  <a href="mailto:chandeepaisuranga99@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-chandeepaisuranga0114%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   &nbsp;
