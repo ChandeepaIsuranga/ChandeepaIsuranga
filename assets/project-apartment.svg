@@ -1,0 +1,41 @@
+<svg width="480" height="190" viewBox="0 0 480 190" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Online Apartment Sales System">
+  <defs>
+    <linearGradient id="oaBg" x1="0" y1="0" x2="480" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="oaStripe" x1="0" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="190" rx="14" fill="url(#oaBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="480" height="4" rx="2" fill="url(#oaStripe)"/>
+
+  <!-- Header Badge -->
+  <rect x="24" y="22" width="128" height="24" rx="12" fill="#818CF8" fill-opacity="0.14" stroke="#818CF8" stroke-opacity="0.4"/>
+  <text x="88" y="38" text-anchor="middle" fill="#A5B4FC" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700">WEB APPLICATION</text>
+  <text x="456" y="38" text-anchor="end" fill="#64748B" font-family="'Fira Code', monospace" font-size="11">PHP • Web</text>
+
+  <!-- Title -->
+  <text x="24" y="76" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="20" font-weight="700">Online Apartment Sales</text>
+  <text x="24" y="100" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">Dynamic property listing &amp; sales web portal</text>
+  <text x="24" y="119" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">with responsive frontend and PHP backend.</text>
+
+  <!-- Tech Pills -->
+  <g transform="translate(24, 142)" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600">
+    <rect width="52" height="26" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="26" y="17" text-anchor="middle" fill="#A5B4FC">PHP</text>
+
+    <rect x="60" width="64" height="26" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="92" y="17" text-anchor="middle" fill="#FB923C">HTML5</text>
+
+    <rect x="132" width="56" height="26" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="160" y="17" text-anchor="middle" fill="#38BDF8">CSS3</text>
+
+    <rect x="196" width="84" height="26" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="238" y="17" text-anchor="middle" fill="#FBBF24">JavaScript</text>
+
+    <text x="432" y="17" text-anchor="end" fill="#A5B4FC" font-weight="700">View Repo →</text>
+  </g>
+</svg>

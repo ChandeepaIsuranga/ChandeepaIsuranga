@@ -1,0 +1,41 @@
+<svg width="480" height="190" viewBox="0 0 480 190" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hotel Management System">
+  <defs>
+    <linearGradient id="hmBg" x1="0" y1="0" x2="480" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="hmStripe" x1="0" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="190" rx="14" fill="url(#hmBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="480" height="4" rx="2" fill="url(#hmStripe)"/>
+
+  <!-- Header Badge -->
+  <rect x="24" y="22" width="122" height="24" rx="12" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.4"/>
+  <text x="85" y="38" text-anchor="middle" fill="#FCD34D" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700">JAVA OOP WEB APP</text>
+  <text x="456" y="38" text-anchor="end" fill="#64748B" font-family="'Fira Code', monospace" font-size="11">Java</text>
+
+  <!-- Title -->
+  <text x="24" y="76" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="20" font-weight="700">Hotel Management System</text>
+  <text x="24" y="100" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">Grand Horizon reservation platform built with</text>
+  <text x="24" y="119" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">JSP, Servlets, Tomcat &amp; clean OOP architecture.</text>
+
+  <!-- Tech Pills -->
+  <g transform="translate(24, 142)" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600">
+    <rect width="54" height="26" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="27" y="17" text-anchor="middle" fill="#FBBF24">Java</text>
+
+    <rect x="62" width="84" height="26" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="104" y="17" text-anchor="middle" fill="#FB923C">JSP/Servlet</text>
+
+    <rect x="154" width="66" height="26" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="187" y="17" text-anchor="middle" fill="#F87171">Tomcat</text>
+
+    <rect x="228" width="64" height="26" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="260" y="17" text-anchor="middle" fill="#CBD5E1">Maven</text>
+
+    <text x="432" y="17" text-anchor="end" fill="#FBBF24" font-weight="700">View Repo →</text>
+  </g>
+</svg>
